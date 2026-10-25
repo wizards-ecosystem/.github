@@ -7,61 +7,70 @@
 
 **Software that carries its own guarantees and runs on your machine.**
 
-
-We build local software for programming, media creation, and authorized security
-testing. Four projects have public releases. Other projects remain in development.
+We build local-first tools for programming, media creation, and authorized security
+testing. Four projects have public releases with their own installation paths.
 
 ## Available now
 
-| Project | What it does | Release |
+| Project | What it does | Get it |
 | --- | --- | --- |
-| [**The Wizard's Lyre**](https://github.com/wizards-ecosystem/wizards-lyre) | A generative music studio powered by ACE-Step 1.5. Generation runs on your own GPU and each song keeps its plan and take history. | [0.1.0](https://github.com/wizards-ecosystem/wizards-lyre/releases/tag/v0.1.0) |
-| [**The Wizard's Brush**](https://github.com/wizards-ecosystem/wizards-brush) | An image and video studio with editing tools, durable queues, and a searchable asset library. It supports local GPUs and remote GPUs you operate. | [0.1.1](https://github.com/wizards-ecosystem/wizards-brush/releases/tag/v0.1.1) |
-| [**The Wizard's Pick**](https://github.com/wizards-ecosystem/wizards-pick) | A terminal assistant for authorized security testing. It uses a local model by default and keeps its sessions and reports in SQLite. | [0.2.0](https://github.com/wizards-ecosystem/wizards-pick/releases/tag/v0.2.0) · [PyPI](https://pypi.org/project/wizards-pick/) |
-| [**The Wizard's Familiar**](https://github.com/wizards-ecosystem/wizards-familiar) | A coding agent that runs entirely on your machine. One standard-library Python file, no dependencies, and a model served locally by llama.cpp. | [0.1.0](https://github.com/wizards-ecosystem/wizards-familiar/releases/tag/v0.1.0) |
+| [**The Wizard's Lyre**](https://github.com/wizards-ecosystem/wizards-lyre) | An ACE-Step 1.5 music studio. Edit a composition plan, generate and compare immutable takes, and export audio with provenance. The HTTP API and MCP server use the same studio workflow. | [Latest release](https://github.com/wizards-ecosystem/wizards-lyre/releases/latest) |
+| [**The Wizard's Brush**](https://github.com/wizards-ecosystem/wizards-brush) | An image and video studio with editing, layered canvases, durable queues, Variant Sets, a searchable library, and HTTP/MCP access. Local and operator-controlled remote GPUs have separate lanes. | [Latest release](https://github.com/wizards-ecosystem/wizards-brush/releases/latest) |
+| [**The Wizard's Pick**](https://github.com/wizards-ecosystem/wizards-pick) | A terminal assistant for authorized security testing. Local inference is the default; SQLite retains sessions and reports. Manual mode proposes commands for the operator to run. | [PyPI](https://pypi.org/project/wizards-pick/) / [release notes](https://github.com/wizards-ecosystem/wizards-pick/releases/latest) |
+| [**The Wizard's Familiar**](https://github.com/wizards-ecosystem/wizards-familiar) | A local coding agent in one standard-library Python file. Windows, Linux and macOS core, read-only Plan mode, in-memory compaction, and a separately provisioned local model server. | [Latest release](https://github.com/wizards-ecosystem/wizards-familiar/releases/latest) |
 
-Pick installs from PyPI:
+### Install and run
 
-```
-pip install wizards-pick    # Python 3.11+
-```
+- **Lyre:** download a release archive with the built studio UI, verify `SHA256SUMS`,
+  then follow the [installation guide](https://github.com/wizards-ecosystem/wizards-lyre/blob/main/docs/INSTALLATION.md).
+- **Brush:** download the standalone archive and checksum, then run its installer.
+  The [getting-started guide](https://github.com/wizards-ecosystem/wizards-brush/blob/main/docs/getting-started.md)
+  covers models, updates and backups. Use the latest release for dependency security fixes.
+- **Pick:** `python -m pip install wizards-pick` (Python 3.11+). Its
+  [README](https://github.com/wizards-ecosystem/wizards-pick#readme) explains local model setup.
+- **Familiar:** install the wheel from GitHub Releases, or run `python familiar.py`
+  from source with Python 3.11+. Start a compatible local model server separately;
+  the optional model launcher is macOS/Apple Silicon only.
 
-Lyre, Brush, and Familiar install from their repositories. Each README gives the steps.
+Lyre and Brush support Linux x86-64 and Windows 11 through WSL2 with an NVIDIA GPU;
+16 GB VRAM is their release-tested local baseline. Both offer opt-in remote GPU
+execution. Choosing that lane sends its job inputs to the worker you configure.
+Pick's bundled model setup targets Linux/WSL2. Familiar's Python core supports
+Windows, Linux and macOS. Each README owns its exact hardware and trust boundary.
 
-Lyre and Brush target Linux x86-64, including Windows 11 through WSL2, and require an
-NVIDIA GPU. Pick's bundled local-model setup also targets Linux and WSL2. Familiar is the
-exception: it targets macOS on Apple Silicon and needs about 21 GB of disk for its model.
-Each repository documents its exact hardware, installation, and security requirements.
+Pick and Familiar can run shell commands with the operator's permissions.
+Their security guides explain execution modes and limits before use:
+[Pick](https://github.com/wizards-ecosystem/wizards-pick/blob/main/SECURITY.md),
+[Familiar](https://github.com/wizards-ecosystem/wizards-familiar/blob/main/SECURITY.md).
 
 ## In development
 
-You cannot use these yet.
+These projects remain private. Their descriptions are not installation offers.
 
 | Project | Current state |
 | --- | --- |
-| **The Wizard's Ink** | Home of **Wizzy**, an experimental statically typed language whose compiler tracks effects, resources, and authority. Wizzy compiles and runs on three backends: a tree-walking interpreter, a bytecode VM, and a Cranelift native tier. Pre-0.1 and source-only. |
-| **The Wizard's Bedrock** | A from-scratch, capability-based Rust kernel for x86-64 and UEFI. Renamed from wizards-os with its history intact; owns hardware, kernel ABI and qualification. Realm owns the operating environment. |
-| **The Wizard's Realm** | The operating environment and shared Wizzy userland, with intended Bedrock and Linux backends. Documentation only; implementation waits on its compiler-readiness gate. |
-| **The Wizard's Conclave** | A local coding-agent orchestrator. v0.1 runs and is frozen; the next implementation waits on Wizzy. |
-| **The Wizard's Courier** | A durable job service for the studios. The specification and conformance corpus are written. No implementation exists, and it waits on the same Wizzy work. |
+| **The Wizard's Ink** | Home of Wizzy, an experimental statically typed language that tracks effects, resources and authority. Private and pre-release; crates.io names at version 0.0.0 are reservations, not compiler releases. |
+| **The Wizard's Bedrock** | A capability-based Rust kernel for x86-64 and UEFI. Owns hardware, the kernel ABI and kernel qualification. A public release is not available. |
+| **The Wizard's Realm** | The operating environment and shared Wizzy userland, with intended Bedrock and Linux backends. Documentation only; its compiler-readiness gate remains closed. |
+| **The Wizard's Conclave** | A coding-agent orchestrator with a frozen TypeScript implementation and a browser board. Its Wizzy rebuild waits on its own language-readiness gate. |
+| **The Wizard's Courier** | A durable job service specified for the studios. Specifications and conformance data exist; implementation waits on its language-readiness gate. |
+| **The Wizard's Helm** | A working desktop operations wall for AI coding sessions and a persistent bot fleet, built with Tauri, TypeScript and Rust. Private; no public release. |
+| **The Wizard's Herald** | A working job-application workspace that evaluates postings and prepares checked resume, cover-letter and interview drafts. Private; it never submits applications. |
 
-The organization also holds internal tooling for maintaining these projects. None of it
-is planned for release.
+Press and Charter are internal organization infrastructure. Press's offline release
+composer is implemented; live delivery remains unqualified. Charter is specified,
+with implementation gated on Wizzy M2 authority/packages/interop plus HTTP.
 
 ## How the projects connect
 
-Wizzy is planned for Realm's userland, the next Conclave, and Courier. Their written gates require specific language capabilities and retained proof.
-Each consumer records its own pinned revision and gate-opening decision when ready.
+Bedrock owns the kernel; Realm owns the operating environment; Ink owns Wizzy.
+The Bedrock and Realm names and artwork are approved in the
+[branding cutover](../brand/bedrock-realm-transition.md).
 
-Bedrock and Realm names were chosen on 2026-10-07. They separate the kernel from
-the operating environment; the [new identities still need branding](../brand/bedrock-realm-transition.md).
+Realm, the Conclave rebuild, and Courier each require a pinned language revision
+and their own retained acceptance evidence. One project's progress does not open
+another project's gate. Lyre and Brush keep their own queues until Courier exists.
 
-Lyre and Brush have their own job queues and are meant to use Courier once it exists. No
-public release depends on any of the private work. Familiar shares nothing with the
-rest: it is one file and a local model.
-
-## Version numbers
-
-A version here is spent only when a project clears a gate it wrote down in advance. Lyre
-0.1.0 covers all six implementation phases listed in its SPEC.md. The numbers stay low
-because the gates are large.
+The four public tools install independently of that private stack. Their release
+notes record what shipped, how to update, what was verified and what remains limited.
+Follow the latest-release links above for current versions and downloadable artifacts.

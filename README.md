@@ -24,26 +24,14 @@ They are two different documents, not two versions of one.
 GitHub falls back to the files here for any repository in the organization that does not
 have its own. A repository's own copy always wins.
 
-Overrides as of 2026-09-06. A repository absent from a row inherits this repository's
-copy of that file.
+Project-specific contribution guides, security policies and templates stay in their
+own repositories. Check that repository before relying on a default. The effective
+policy follows GitHub's [community health file precedence](https://docs.github.com/en/communities/setting-up-your-project-for-healthy-contributions/creating-a-default-community-health-file).
 
-| File | Overridden today by |
-| --- | --- |
-| [`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md) | Lyre, Brush |
-| [`CONTRIBUTING.md`](CONTRIBUTING.md) | Wizzy, Lyre, Brush, Pick, Herald |
-| [`SECURITY.md`](SECURITY.md) | Wizzy, Lyre, Brush, Pick, Familiar, Herald |
-| [`SUPPORT.md`](SUPPORT.md) | Wizzy, Lyre, Brush, Herald |
-| [`.github/ISSUE_TEMPLATE/`](.github/ISSUE_TEMPLATE/) | Lyre, Brush, Pick, Conclave, Herald |
-| [`.github/PULL_REQUEST_TEMPLATE.md`](.github/PULL_REQUEST_TEMPLATE.md) | Wizzy, Lyre, Brush, Pick, Conclave, Herald |
-
-The OS, Courier, Charter, and Press override nothing and inherit all six. Conclave has
-its own templates but no `CONTRIBUTING.md`, `SECURITY.md`, or `SUPPORT.md`.
-
-OS is the name in that dated inventory. Bedrock is now the renamed kernel
-repository and Realm the separate operating environment. The
-[branding cutover](brand/bedrock-realm-transition.md) records their approved
-identities and validated exports. The historical defaults inventory is not a
-fresh settings check.
+The public profile links to current releases rather than duplicating a version
+inventory. Keep its capabilities, supported platforms and installation paths aligned
+with each project's README and release notes. Private consumer gates remain owned by
+their repositories.
 
 ## Also here
 
