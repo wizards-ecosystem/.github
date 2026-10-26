@@ -7,8 +7,24 @@
 
 **Software that carries its own guarantees and runs on your machine.**
 
-We build local-first tools for programming, media creation, and authorized security
-testing. Four projects have public releases with their own installation paths.
+Independent software by **[Isaac Limb](https://isaaclimb.com/)**
+(**[limbwizard](https://github.com/limbwizard)**): Rust systems, local-first creative
+software, developer tools, and authorized security testing.
+
+## Experimental public source
+
+[**The Wizard's Bedrock**](https://github.com/wizards-ecosystem/wizards-bedrock) is
+Isaac Limb's x86_64 UEFI kernel in Rust, with capability handles, an async ABI,
+EEVDF scheduling, and read-only NVMe/FAT32 storage.
+[**v0.1.0**](https://github.com/wizards-ecosystem/wizards-bedrock/releases/tag/v0.1.0)
+is an immutable, experimental **source-only prerelease**. The repository and
+contributions are public. It is not a qualified kernel distribution: no new
+kernel image or VM appliance, complete userland, current hardware qualification,
+production-readiness, stable ABI, or completed security-audit claim.
+[Source and build instructions](https://github.com/wizards-ecosystem/wizards-bedrock#readme)
+· [Contributing](https://github.com/wizards-ecosystem/wizards-bedrock/blob/main/CONTRIBUTING.md)
+
+The four tools below have public releases with their own installation paths.
 
 ## Available now
 
@@ -50,7 +66,6 @@ These projects remain private. Their descriptions are not installation offers.
 | Project | Current state |
 | --- | --- |
 | **The Wizard's Ink** | Home of Wizzy, an experimental statically typed language that tracks effects, resources and authority. Private and pre-release; crates.io names at version 0.0.0 are reservations, not compiler releases. |
-| **The Wizard's Bedrock** | A capability-based Rust kernel for x86-64 and UEFI. Owns hardware, the kernel ABI and kernel qualification. A public release is not available. |
 | **The Wizard's Realm** | The operating environment and shared Wizzy userland, with intended Bedrock and Linux backends. Documentation only; its compiler-readiness gate remains closed. |
 | **The Wizard's Conclave** | A coding-agent orchestrator with a frozen TypeScript implementation and a browser board. Its Wizzy rebuild waits on its own language-readiness gate. |
 | **The Wizard's Courier** | A durable job service specified for the studios. Specifications and conformance data exist; implementation waits on its language-readiness gate. |
@@ -71,6 +86,6 @@ Realm, the Conclave rebuild, and Courier each require a pinned language revision
 and their own retained acceptance evidence. One project's progress does not open
 another project's gate. Lyre and Brush keep their own queues until Courier exists.
 
-The four public tools install independently of that private stack. Their release
+The four public tools install independently of the kernel and private compiler/userland projects. Their release
 notes record what shipped, how to update, what was verified and what remains limited.
 Follow the latest-release links above for current versions and downloadable artifacts.
