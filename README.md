@@ -30,8 +30,8 @@ policy follows GitHub's [community health file precedence](https://docs.github.c
 
 The public profile links to current releases rather than duplicating a version
 inventory. Keep its capabilities, supported platforms and installation paths aligned
-with each project's README and release notes. Private consumer gates remain owned by
-their repositories.
+with each project's README and release notes. Only public facts belong there; private
+plans, research and the project inventory stay in `.github-private`.
 
 ## Also here
 
