@@ -11,12 +11,6 @@
         "site/public/brand"
       ]
     },
-    "services/wizards-conclave": {
-      "conclave": [
-        "docs/assets",
-        "web/assets"
-      ]
-    },
     "services/wizards-courier": {
       "courier": [
         "docs/assets"

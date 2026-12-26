@@ -21,6 +21,6 @@ Build with `npm --prefix tooling run build`; validate with
 `node tooling/sync-assets.mjs --workspace ROOT --project bedrock` or
 `--project realm`; add `--check` to verify copies without writes.
 
-The kernel repository and local folder are wizards-bedrock. Realm remains
-documentation only and its compiler-readiness gate remains CLOSED. Branding
-does not claim a working product or equivalent backend security.
+The kernel repository and local folder are wizards-bedrock. When this cutover was
+recorded, on 2026-10-07, Realm was documentation only and its compiler-readiness
+gate was closed. Artwork makes no claim about either project's readiness.
