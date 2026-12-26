@@ -15,7 +15,7 @@ ambition. Each project's README says what it does now.
 
 ```mermaid
 flowchart LR
-    You[You, and any assistant or model you bring]
+    You[You]
     subgraph Frontier[Independent frontier projects]
         Wizzy[Wizzy, a language]
         Bedrock[Bedrock, a kernel]
@@ -34,7 +34,7 @@ flowchart LR
     You --> Tools
     You --> Optional
     Wizzy -. shared open question .- Bedrock
-    Realm -->|desktop written in| Wizzy
+    Realm -->|desktop programs written in| Wizzy
 ```
 
 ## Frontier projects
@@ -61,8 +61,8 @@ MCP. Pick and Familiar talk to a model server you run. No tool here needs anothe
 
 Lyre and Brush need Linux or WSL2 and an NVIDIA GPU; 16 GB of VRAM is the tested baseline.
 Their optional remote GPU lanes send job inputs to the worker you configure. Pick and
-Familiar can run shell commands with your permissions, so read their security guides
-first: [Pick](https://github.com/wizards-ecosystem/wizards-pick/blob/main/SECURITY.md),
+Familiar can run shell commands with your permissions, and Familiar does not ask first, so
+read their security guides before use: [Pick](https://github.com/wizards-ecosystem/wizards-pick/blob/main/SECURITY.md),
 [Familiar](https://github.com/wizards-ecosystem/wizards-familiar/blob/main/SECURITY.md).
 
 ## In private development
@@ -71,5 +71,5 @@ Both are optional. Nothing above depends on them, and neither is available to in
 
 | Project | Current state |
 | --- | --- |
-| **Wizards Helm** | A visual interface for managing AI coding sessions you already run. It works with Claude Code today. |
-| **The Wizard's Realm** | A Linux distribution based on CachyOS and Hyprland, with a desktop, installer and updater written in Wizzy. It works in a virtual machine and has not run on real hardware. |
+| **Wizards Helm** | A visual interface for managing AI coding sessions you already run. Claude Code is the only provider it supports so far, and some controls have not yet been tested against the real thing. |
+| **The Wizard's Realm** | A Linux distribution based on CachyOS and Hyprland, with its bar, launcher, settings app and installer written in Wizzy. Version 0.1.0 has worked in a virtual machine and never on a real computer. Installed copies cannot receive a new Realm version yet. |
