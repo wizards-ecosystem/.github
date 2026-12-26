@@ -114,7 +114,7 @@ for (const [id, project] of Object.entries(projects)) {
     const caption =
       id === "ink"
         ? lettering(
-            "Wizzy / experimental / pre-0.1 / source-only",
+            "Wizzy / simple source / sophisticated compiler",
             24,
             openSync(
               path.join(

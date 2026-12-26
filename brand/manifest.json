@@ -365,18 +365,18 @@
       "transparent": true
     },
     "ink/ink-social.svg": {
-      "sha256": "cc28b1c22dbb40a710939b0d6c88e5ee77e8c975311ec081e7f5682cf69779a6",
+      "sha256": "7d955cbdf86dd8043302e721a7262019f7ff3b4d5db65b705631eda5a7805a86",
       "width": 1200,
       "height": 630,
-      "bytes": 194421,
+      "bytes": 196753,
       "role": "social",
       "transparent": false
     },
     "ink/ink-social.png": {
-      "sha256": "a6e8c5bdfa7bebeb685c5a8fa446aa756d462111c1e342d5bf6947afc0e4bbcb",
+      "sha256": "2520b29106da341a47b12f47b5c4241cdcd7ff87742fbad4903e201d4c8ed5d0",
       "width": 1200,
       "height": 630,
-      "bytes": 227537,
+      "bytes": 227904,
       "role": "social",
       "transparent": false
     },

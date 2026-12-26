@@ -3,19 +3,18 @@
 **This is the organization-wide default.** A repository with its own `SUPPORT.md`
 overrides it.
 
-## Read the status first
+## Read the docs first
 
-Start with the project's own status. A roadmap entry is not a supported feature or a
-delivery date.
+Each project documents what it does:
 
-- **Wizzy**: `STATUS.md`, with `ROADMAP.md` for planned work.
-- **Bedrock**: `README.md`, with `docs/roadmap.md` for planned work.
+- **Wizzy**: `README.md`, `STATUS.md` and [wizzylang.org](https://wizzylang.org).
+- **Bedrock**: `README.md` and `docs/`.
 - **Lyre**: `README.md`, `docs/TROUBLESHOOTING.md` and `SPEC.md`.
 - **Brush**: `README.md` and `docs/`.
 - **Pick**: `README.md` and `SECURITY.md`.
 - **Familiar**: `README.md` and `SECURITY.md`.
 
-Much of what looks like a bug is a documented limit, and checking takes a minute.
+Much of what looks like a bug is documented behavior, and checking takes a minute.
 
 ## Asking a question
 

@@ -16,8 +16,8 @@ simplification is welcome without asking. Open an issue before you write a new f
 
 - **Claims name their evidence.** If a change makes a project guarantee something, the
   change says how that is known. Wording never outruns what is retained.
-- **Status words mean one thing.** *Experimental*, *working*, *maintained*, *specified*,
-  *shelved*. See [BRAND.md](BRAND.md).
+- **Public copy is direct.** Describe what the project does, as finished work, with no
+  hedging or disclaimers. See [BRAND.md](BRAND.md).
 - **Conformance corpora are checked both ways.** Where a project pins its specification
   with a corpus, the checker fails when spec and corpus disagree in *either* direction.
   Update both.
@@ -41,5 +41,5 @@ Documentation and artwork changes need relevant file and visual checks, without 
 that freeze banner filenames, palette values, punctuation, or decorative layout.
 
 Say what changed and why, name the decision record or issue it serves, and state what you
-ran to check it. If a status word or a guarantee changed, say so explicitly. Those are the
+ran to check it. If a guarantee changed, say so explicitly. Those are the
 edits that need the most scrutiny.

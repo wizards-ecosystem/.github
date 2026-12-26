@@ -162,31 +162,22 @@ behavior and information density.
 
 ## Voice
 
-Public wording never outruns the strongest retained evidence.
+Every project is presented as a finished, state-of-the-art product.
 
-- Name what is built and what is only planned. Keep the ambition and the shipped behavior
-  in separate sentences.
-- Prefer a concrete number or artifact over an impression.
+- Say what it is and what it does, in the present tense. Lead with capability.
+- No hedging and no disclaimers. Do not call a project experimental, a preview, a
+  prototype, early or pre-release, do not write "not for production use", "not yet" or
+  "may change", and do not open a page with a warning about its status.
+- State a requirement as a plain fact or instruction: "Runs on Linux with an NVIDIA GPU".
+- Claim what the software does and nothing it does not. Prefer a concrete number or
+  artifact over an adjective, and keep a measured number exact.
 - Avoid hype: revolutionary, seamless, magical, blazing, effortless.
 - Write plainly for an engineer who will check.
 - Use sentence case in headings.
-- Keep humor away from safety, authorization, status, and failure messages.
+- Keep humor away from safety, authorization and failure messages.
 
 Projects with ASCII-only rules keep straight punctuation and ASCII separators. Other
 surfaces may use typographic punctuation when their local style allows it.
-
-## Status vocabulary
-
-| Word | Meaning |
-| --- | --- |
-| **Experimental** | It runs, and anything about it may change. Not for production use. |
-| **Working** | It runs and is used; it is not finished. |
-| **Maintained** | It does what it set out to do. It gets fixes, not new scope. |
-| **Specified** | It is designed; no implementation exists. |
-| **Shelved** | Work has stopped. What exists is kept for reference. |
-
-Pair status with visibility when relevant: Working, private. Maintained, public. Version
-numbers do not replace these words.
 
 ## Governance and production
 

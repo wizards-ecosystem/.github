@@ -34,8 +34,7 @@ with each project's README and release notes. Only public facts belong there.
 
 ## Also here
 
-[**`BRAND.md`**](BRAND.md) holds the naming model, visual direction, voice, and status
-vocabulary. The production artwork, semantic tokens, usage rules, provenance, and pinned
+[**`BRAND.md`**](BRAND.md) holds the naming model, visual direction and voice. The production artwork, semantic tokens, usage rules, provenance, and pinned
 build live in [**`brand/`**](brand/). Together they are the authority; where a repository
 disagrees, the repository is out of date.
 
