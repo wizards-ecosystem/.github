@@ -42,7 +42,7 @@ use **the ecosystem** in running prose.
 | --- | --- | --- |
 | **The Wizard's Ink** | `wizards-ink` | The project and home of the Wizzy language |
 | **The Wizard's Bedrock** | `wizards-bedrock` | The Rust kernel; renamed from wizards-os |
-| **The Wizard's Realm** | `wizards-realm` | The Linux distribution with a desktop written in Wizzy |
+| **The Wizard's Realm** | `wizards-realm` | The Linux distribution with desktop programs written in Wizzy |
 | **Wizards Helm** | `wizards-helm` | The interface for managing AI sessions; it has no drawn identity |
 | **The Wizard's Lyre** | `wizards-lyre` | The music studio |
 | **The Wizard's Brush** | `wizards-brush` | The image and video studio |
@@ -53,9 +53,9 @@ Use the full display name in a title, heading, or first prose mention. Afterward
 project word: Ink, Bedrock, Realm, Helm, Lyre, Brush, Pick, or Familiar. Slugs, commands,
 package names, binary names, and file paths do not take apostrophes.
 
-The collection also keeps approved artwork for Conclave, Courier, Herald, Press and
-Charter. Their artwork is an identity record. It does not make them products of the
-ecosystem or say that they are maintained.
+The collection also keeps approved artwork for names that are not in this table. That
+artwork is an identity record. It does not make them products of the ecosystem or say
+that they are maintained.
 
 Wizzy is the language. The Wizard's Ink is its project and repository. Do not replace
 language-context uses of `Wizzy` with the project name.
