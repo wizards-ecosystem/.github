@@ -5,12 +5,10 @@ body:
   - type: markdown
     attributes:
       value: |
-        **Check whether the project is gated first.** Conclave and Courier are blocked
-        on Wizzy and are not taking implementation work in another language. That
-        refusal is the design.
+        The tools here are kept small on purpose, so describe the task before the feature.
 
-        Check the roadmap too. A roadmap entry is not a delivery date, but it does mean
-        the idea is already accepted.
+        If the project has a roadmap, check it first. A roadmap entry is not a delivery
+        date, but it does mean the idea is already accepted.
   - type: textarea
     id: need
     attributes:

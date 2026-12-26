@@ -7,7 +7,7 @@ body:
       value: |
         **Check the status page first.** Every project here states what is built, and
         much of what looks like a defect is a documented limit. Wizzy has
-        `STATUS.md`, Lyre has `HANDOFF.md`, Conclave has `docs/GAPS.md`.
+        `STATUS.md`; for the others, start with the README.
 
         Security concerns do **not** go here. See the project's `SECURITY.md`.
   - type: input

@@ -9,7 +9,8 @@ This document is the authority for naming, visual identity, voice, and status la
 across The Wizard's Ecosystem. The distributable artwork, semantic tokens, build tools,
 and production guidance live in [`brand/`](brand/).
 
-> Software that carries its own guarantees and runs on your machine.
+> What would computing look like if we could design the entire relationship between humans,
+> intelligence, software and hardware from the beginning?
 
 ## Brand idea
 
@@ -26,6 +27,8 @@ Permanent brand truths:
 
 - Free and open source by design. The behavior should feel inspectable and user-owned.
 - Local-first by design. Prefer tangible instruments over cloud or network metaphors.
+- Bring your own intelligence. Aim to work with whatever assistant, model or provider
+  account a person already has, and name the ones that work today.
 - Evidence-bound. Public claims never outrun retained evidence.
 - Serious work without a serious face. Personality is welcome; safety and status stay
   unmistakable.
@@ -38,29 +41,28 @@ use **the ecosystem** in running prose.
 | Display name | Repository or package | Note |
 | --- | --- | --- |
 | **The Wizard's Ink** | `wizards-ink` | The project and home of the Wizzy language |
-| **The Wizard's Bedrock** | `wizards-bedrock` | The Rust kernel, hardware support, native ABI and kernel qualification; renamed from wizards-os |
-| **The Wizard's Realm** | `wizards-realm` | The operating environment and shared Wizzy userland; documentation only, with intended Bedrock and Linux backends |
-| **The Wizard's Conclave** | `wizards-conclave` | The orchestrator |
-| **The Wizard's Courier** | `wizards-courier` | The durable job vendor |
+| **The Wizard's Bedrock** | `wizards-bedrock` | The Rust kernel; renamed from wizards-os |
+| **The Wizard's Realm** | `wizards-realm` | The Linux distribution with a desktop written in Wizzy |
+| **Wizards Helm** | `wizards-helm` | The interface for managing AI sessions; it has no drawn identity |
 | **The Wizard's Lyre** | `wizards-lyre` | The music studio |
 | **The Wizard's Brush** | `wizards-brush` | The image and video studio |
 | **The Wizard's Pick** | `wizards-pick` | The security tool |
 | **The Wizard's Familiar** | `wizards-familiar` | The local coding agent |
-| **The Wizard's Herald** | `wizards-herald` | The local job-application workspace |
-| **The Wizard's Press** | `wizards-press` | Internal release drafts and public distribution observations; live delivery unqualified |
-| **The Wizard's Charter** | `wizards-charter` | Internal project assessment; specified, not built |
 
 Use the full display name in a title, heading, or first prose mention. Afterwards, use the
-project word: Ink, Bedrock, Realm, Conclave, Courier, Lyre, Brush, Pick, Familiar, Herald, Press, or Charter. Slugs, commands, package
-names, binary names, and file paths do not take apostrophes.
+project word: Ink, Bedrock, Realm, Helm, Lyre, Brush, Pick, or Familiar. Slugs, commands,
+package names, binary names, and file paths do not take apostrophes.
+
+The collection also keeps approved artwork for Conclave, Courier, Herald, Press and
+Charter. Their artwork is an identity record. It does not make them products of the
+ecosystem or say that they are maintained.
 
 Wizzy is the language. The Wizard's Ink is its project and repository. Do not replace
 language-context uses of `Wizzy` with the project name.
 
-The Wizard's OS and wizards-os are historical identities. The kernel folder and
-GitHub repository are now wizards-bedrock; Realm has its own repository and
-artwork. Compatibility ABI identifiers and historical qualifications retain
-their versions. Neither branding nor the rename opens language gates.
+The Wizard's OS and wizards-os are historical identities. The kernel is now
+wizards-bedrock; Realm has its own repository and artwork. Compatibility ABI
+identifiers and historical qualifications retain their versions.
 
 ## Identity architecture
 
@@ -162,8 +164,8 @@ behavior and information density.
 
 Public wording never outruns the strongest retained evidence.
 
-- Name what is built, what is specified, and what is gated.
-- Name the dependency or record that holds a gate.
+- Name what is built and what is only planned. Keep the ambition and the shipped behavior
+  in separate sentences.
 - Prefer a concrete number or artifact over an impression.
 - Avoid hype: revolutionary, seamless, magical, blazing, effortless.
 - Write plainly for an engineer who will check.
@@ -177,13 +179,14 @@ surfaces may use typographic punctuation when their local style allows it.
 
 | Word | Meaning |
 | --- | --- |
+| **Experimental** | It runs, and anything about it may change. Not for production use. |
 | **Working** | It runs and is used; it is not finished. |
-| **Frozen** | It runs and is not being extended because a successor is coming. |
-| **Specified** | It is designed and pinned by a conformance corpus; no implementation exists. |
-| **Gated** | It is blocked on a named dependency with a written gate. |
+| **Maintained** | It does what it set out to do. It gets fixes, not new scope. |
+| **Specified** | It is designed; no implementation exists. |
+| **Shelved** | Work has stopped. What exists is kept for reference. |
 
-Pair status with visibility when relevant: Working, private. Specified, private. Working,
-public. Version numbers do not replace these words.
+Pair status with visibility when relevant: Working, private. Maintained, public. Version
+numbers do not replace these words.
 
 ## Governance and production
 

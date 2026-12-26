@@ -5,8 +5,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        These projects are design-first: decisions are written down before the code and
-        an accepted decision is law over any README.
+        For projects that keep decision records. An accepted decision outranks the README.
 
         **A disagreement with an accepted decision is resolved by a new decision record,
         not by an issue.** This form is where that conversation starts.

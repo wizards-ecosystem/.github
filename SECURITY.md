@@ -1,8 +1,7 @@
 # Reporting a security concern
 
 **This is the organization-wide default.** A repository with its own `SECURITY.md`
-overrides it. Wizzy, Lyre, and Brush each have one, and theirs is authoritative for those
-projects.
+overrides it. Every public project here has its own, and that one is authoritative.
 
 ## How to report
 
@@ -22,8 +21,6 @@ Remove credentials, private source, and personal data before sending.
 
 ## What this document does not promise
 
-This software is early. Most of it is private, none of it has a published release, and
-this organization has **not** established supported versions, a disclosure timeline, a
-response-time commitment, or an acknowledgement process. Those become real per project at
-that project's own public-preview gate, and are recorded there. A report will be read and
-handled.
+This organization has **not** established supported versions, a disclosure timeline, a
+response-time commitment, or an acknowledgement process. A project that commits to one
+records it in its own `SECURITY.md`. A report will be read and handled.
