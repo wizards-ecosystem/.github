@@ -11,28 +11,13 @@
         "site/public/brand"
       ]
     },
-    "services/wizards-courier": {
-      "courier": [
-        "docs/assets"
-      ]
-    },
     "tools/wizards-familiar": {
       "familiar": [
         "docs/assets"
       ]
     },
-    "tools/wizards-herald": {
-      "herald": [
-        "docs/assets"
-      ]
-    },
     "tools/wizards-press": {
       "press": [
-        "docs/assets"
-      ]
-    },
-    "tools/wizards-charter": {
-      "charter": [
         "docs/assets"
       ]
     },
